@@ -3,6 +3,9 @@
 Alle vesentlige endringer for norgeskart vil bli dokumentert i denne filen. Alle vesentlige endringer skal refereres til en sak i vårt internt issue tracker system. 
 Sakene i parentes er i dev miljøet og skal bli flyttet til produksjon i løpet av den påfølgende uken.
 
+## Uke 4
+- (TNT-435): Rette nynorsken
+
 ## Uke 3
 - (TNT-452): Lagt til nødplakat
 - (TNT-448): Lagt til utvalgsdialog for utskift

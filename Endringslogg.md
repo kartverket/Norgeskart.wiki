@@ -5,7 +5,8 @@ Sakene i parentes er i dev miljøet og skal bli flyttet til produksjon i løpet 
 
 ## Uke 5
 - (TNT-488): Bugfix på tegning og redigering av disse
-- (TNT-452): Nødplakat fiksing, samt nedlasting av profil som bilde
+- (TNT-452): Nødplakat fiksing.
+- (TNT-455): Høydeprofil. Lage og laste ned som bilde og csv
 
 ## Uke 4
 - (TNT-435): Rette nynorsken

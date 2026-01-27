@@ -3,6 +3,10 @@
 Alle vesentlige endringer for norgeskart vil bli dokumentert i denne filen. Alle vesentlige endringer skal refereres til en sak i vårt internt issue tracker system. 
 Sakene i parentes er i dev miljøet og skal bli flyttet til produksjon i løpet av den påfølgende uken.
 
+## Uke 5
+- (TNT-488): Bugfix på tegning og redigering av disse
+- (TNT-452): Nødplakat fiksing
+
 ## Uke 4
 - (TNT-435): Rette nynorsken
 

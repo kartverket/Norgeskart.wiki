@@ -4,6 +4,8 @@ Alle vesentlige endringer for norgeskart vil bli dokumentert i denne filen. Alle
 Sakene i parentes er i dev miljøet og skal bli flyttet til produksjon i løpet av den påfølgende uken.
 
 ## Uke 5
+- (TNT-458): Forbedringer på tegneverktøy
+- (TNT-451): Endringer på infoboksen
 - (TNT-488): Bugfix på tegning og redigering av disse
 - (TNT-452): Nødplakat fiksing.
 - (TNT-455): Høydeprofil. Lage og laste ned som bilde og csv

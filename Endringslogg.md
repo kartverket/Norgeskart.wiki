@@ -2,6 +2,14 @@
 
 Alle vesentlige endringer for norgeskart vil bli dokumentert i denne filen. Alle vesentlige endringer skal refereres til en sak i vårt internt issue tracker system. 
 Sakene i parentes er i dev miljøet og skal bli flyttet til produksjon i løpet av den påfølgende uken.
+## Uke 6
+- (TNT-418): Splitte merket og ikke merket sti
+- (TNT-510): Å kunne bruke tastatur for å zoome/panorer
+- (TNT-511): Fiksed at bilde i featureInfo for tilgjenglighet ikke vises
+- (TNT-496): Koordinater øverst på resultatboks
+- (TNT-493): Tegnforklaring --> drawer ref kartverkets designsystem
+- (TNT-480): Få inn antall kartlag som "varsling" på temakart
+- (TNT-481): Mulighet å nullstille valgte kartlag med ett klikk
 
 ## Uke 5
 - (TNT-473): Språkvelger i toolbar

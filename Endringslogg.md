@@ -2,6 +2,36 @@
 
 Alle vesentlige endringer for norgeskart vil bli dokumentert i denne filen. Alle vesentlige endringer skal refereres til en sak i vårt internt issue tracker system. 
 Sakene i parentes er i dev miljøet og skal bli flyttet til produksjon i løpet av den påfølgende uken.
+
+## Uke 9
+- (TNT-525): Fikset kartnavigering/scrolling på Android (touch-action og overscroll)
+- (TNT-529): Justert størrelser/layout på UI-elementer
+- (TNT-534): Bytte bakgrunnskart automatisk når sjøkart er aktivt
+- (TNT-540): Fikset at nautisk kart lastet på nytt ved klikk i kartet
+- (TNT-541): Fikset uskarpt kart
+- Sjøkart lagt til som temavalg
+- Justerte temalag
+- Fix: korrekt tildeling av bredde- og lengdegrad ved koordinatparsing
+- Fix: håndtering av manglende feltkonfigurasjon i FeatureProperties-validering
+
+## Uke 8
+- (TNT-508): Forbedringer på tegneverktøy for mobil
+- (TNT-443): Fuzzy-søk for stedsnavn aktivert; viser nå totalt antall treff
+- (TNT-528): Fikset tekst-visningsfeil
+- Lagt til cookies-knapp i grensesnittet
+- Endret "print"-knapp til "Skriv ut"
+- Fix: dobbel skråstrek i utskrift-URL
+- Justert layout på kartkontrollknapper (lg-skjerm)
+
+## Uke 7
+- (TNT-469): Refaktorert EPSG-koordinatparsing; støtter nå alle tillatte koordinatsystem og prefikser
+- (TNT-517): Tegninger inkludert ved utskrift
+- (TNT-530): Fikset kartinteraksjonsfeil (layout, overflow, pekerbegivenheter)
+- Nautisk bakgrunnskart lagt til
+- Temalag inkluderes nå i utskrift
+- Fix: søk fungerer nå korrekt uten komma i koordinater
+- Fix: oppdatert Content-Security-Policy for å tillate data-URI-bilder
+
 ## Uke 6
 - (TNT-418): Splitte merket og ikke merket sti
 - (TNT-510): Å kunne bruke tastatur for å zoome/panorer

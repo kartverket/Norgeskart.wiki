@@ -1,5 +1,3 @@
-# Supported Coordinate Search Formats
-
 All formats are tested in [`test/shared/utils/coordinateParser.test.ts`](../test/shared/utils/coordinateParser.test.ts).
 
 ---

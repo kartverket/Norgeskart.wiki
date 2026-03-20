@@ -3,6 +3,49 @@
 Alle vesentlige endringer for norgeskart vil bli dokumentert i denne filen. Alle vesentlige endringer skal refereres til en sak i vårt internt issue tracker system. 
 Sakene i parentes er i dev miljøet og skal bli flyttet til produksjon i løpet av den påfølgende uken.
 
+## Uke 12
+- (TNT-608): Fikset geocaching-koordinater og utvidet koordinattester
+- (TNT-613): Sjøgrense-lag flyttet til eget tema i temakart
+- (TNT-616): Fikset uønsket scroll på hele siden ved åpning av infobox; justert høyde på kartvelger og tegneverktøy på mobil
+- (TNT-617): Navneendringer i grensesnittet
+- (TNT-618): Fikset manglende bakgrunnskart-bug; refaktorert logikk for kartlag og projeksjoner med atom-effekter
+- (TNT-621): Fikset posisjonering i "Rett i kartet"-dialog
+- (TNT-635): Remappet temalag
+- (TNT-637, TNT-638): Koordinatvisning bruker nå EUREF89 (ikke ETRS89); forbedret format og visning av koordinater
+- (TNT-639, TNT-640): Fikset rekkefølge på features i featureInfo
+- (TNT-645): Sjøkartraster bruker nå WMS i stedet for WMTS
+- (TNT-646): Automatisk navigering til egenskapsfanen i infobox
+- (TNT-647): Tekst- og ordlydforbedringer for utskrift (norsk og engelsk)
+- (TNT-650): Fikset kartlag-logikk i atom
+- (TNT-654): Fikset CRS-bug i projeksjonsvelger
+- Lagt til adressevisning i eiendomsinfo
+- Oppdatert navn på dybdedatakvalitet i sjøkart
+- Fikset høyde på cookie-banner på mobil
+- Forbedret WMS-lagkonfigurasjon for utskrift
+
+## Uke 11
+- (TNT-431): Import av GML, GPX og GeoJSON til tegnelaget
+- (TNT-584): Forbedringer av koordinatvisning i infobox
+- (TNT-594): Snapping i tegnefunksjonen
+- (TNT-603): Oppdatert navn på topografiske kartlag
+- (TNT-609): Lagt til Svalbard og Jan Mayen som bakgrunnskart
+- (TNT-610): Fjernet hover-effekt fra bakgrunnskartvelgeren
+- (TNT-611): Fikset skrivefeil i grensesnittet
+- Fikset ødelagt projeksjonsvelger
+- Lagt til geoportal-videresending i Caddyfile
+
+## Uke 10
+- (TNT-489): Opplasting av GPX-fil som høydeprofil
+- (TNT-524): Fikset visning og overvåking av brukers GPS-posisjon
+- (TNT-546): Forbedret feilsporing (Posthog) for søk, kartlag og utskrift
+- (TNT-556): Målinger forsvinner nå ved Esc-trykk under tegning
+- (TNT-561): Mulighet for å bytte om bredde- og lengdegrad i koordinatvisning
+- (TNT-567): Fjernet standard rotasjonsknapp ved kartrotasjon
+- (TNT-568): Lenke til arkivversjonen av Norgeskart i toolbar med koordinattransformasjon
+- (TNT-575): Forbedringer av tegneverktøy: sletteknapp i toolbar, tooltips og bedre mobilvisning
+- (TNT-588): Fikset geolokasjon (Min posisjon)
+- Fikset koordinatrekkefølge (lat/lon) i koordinatvisning
+
 ## Uke 9
 - (TNT-525): Fikset kartnavigering/scrolling på Android (touch-action og overscroll)
 - (TNT-529): Justert størrelser/layout på UI-elementer

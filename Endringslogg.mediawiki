@@ -2,25 +2,26 @@
 
 Alle vesentlige endringer for norgeskart vil bli dokumentert i denne filen. Alle vesentlige endringer skal refereres til en sak i vårt internt issue tracker system. 
 Sakene i parentes er i dev miljøet og skal bli flyttet til produksjon i løpet av den påfølgende uken.
-  ## Uke 15
-  - (TNT-612): Lagt til mulighet for å velge stiplet linje i tegnefunksjonen
-  - (TNT-619): U-tasten skjuler/viser menyen; tips om dette lagt til i tips og triks
-  - (TNT-628): Oppdatert tekst og lenker i tips og triks
-  - (TNT-668): Refaktorert koordinatparser; forbedret DM-parsing med norske retningssuffikser og utvidet EPSG-håndtering
-  - (TNT-678): Lagt til mulighet for å minimere innholdet i infobox
-  - Fikset henting av bakgrunnskartlag basert på valgt projeksjon
-  - Forbedret WMS-lagspørring for ImageWMS-lag
-  - Fjernet ECC fra nautisk kart midlertidig
-  - Fikset kompass som ikke viste nord i henhold til valgt projektion
 
-  ## Uke 14
-  - Oppdatert layout-skalering for A3-formater i utskrift
-  - Fikset dobbel URL-encoding i kommunesøk
-  - Lagt til tooltip for bakgrunnskartvelger
+## Uke 15
+- (TNT-612): Lagt til mulighet for å velge stiplet linje i tegnefunksjonen
+- (TNT-619): U-tasten skjuler/viser menyen; tips om dette lagt til i tips og triks
+- (TNT-628): Oppdatert tekst og lenker i tips og triks
+- (TNT-668): Refaktorert koordinatparser; forbedret DM-parsing med norske retningssuffikser og utvidet EPSG-håndtering
+- (TNT-678): Lagt til mulighet for å minimere innholdet i infobox
+- Fikset henting av bakgrunnskartlag basert på valgt projeksjon
+- Forbedret WMS-lagspørring for ImageWMS-lag
+- Fjernet ECC fra nautisk kart midlertidig
+- Fikset kompass som ikke viste nord i henhold til valgt projektion
 
-  ## Uke 13
-  - Lagt til versjonsnummer og byggdato i "Om oss"-dialogen
-  - Fikset feil i plakatkomponent (nødplakat)
+## Uke 14
+- Oppdatert layout-skalering for A3-formater i utskrift
+- Fikset dobbel URL-encoding i kommunesøk
+- Lagt til tooltip for bakgrunnskartvelger
+
+## Uke 13
+- Lagt til versjonsnummer og byggdato i "Om oss"-dialogen
+- Fikset feil i plakatkomponent (nødplakat)
 
 ## Uke 12
 - (TNT-608): Fikset geocaching-koordinater og utvidet koordinattester

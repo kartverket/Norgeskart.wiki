@@ -1,7 +1,4 @@
-# Endringslogg for Norgeskart
-
 Alle vesentlige endringer for norgeskart vil bli dokumentert i denne filen. Alle vesentlige endringer skal refereres til en sak i vårt internt issue tracker system. 
-Sakene i parentes er i dev miljøet og skal bli flyttet til produksjon i løpet av den påfølgende uken.
 
 ## Uke 15
 - (TNT-612): Lagt til mulighet for å velge stiplet linje i tegnefunksjonen

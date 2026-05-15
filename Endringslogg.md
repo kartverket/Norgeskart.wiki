@@ -1,5 +1,40 @@
 Alle vesentlige endringer for norgeskart vil bli dokumentert i denne filen. Alle vesentlige endringer skal refereres til en sak i vårt internt issue tracker system. 
 
+## Uke 20
+- (TNT-698): Fikset manglende målinger i PDF-eksport
+- (TNT-709): Flyttet «Vis eiendom»-bryter til bedre plassering
+- (TNT-713): Bedre treffsikkerhet ved valg og dra av objekter på kartet
+- (TNT-715, TNT-716): Lagt til adressetype i veisøkeresultater; fikset husnummervalg
+- (TNT-717): Oppdatert tekst i «Rett i kartet»-dialogen
+- Fikset tekst i «Rett i kartet»-dialogen
+
+## Uke 19
+- (TNT-636): Forbedret redigering av objektinfo i infobox
+- (TNT-643): Bakgrunnskart kan nå velges selv om ingen kartlag er aktive
+- (TNT-696): Nynorsk-rettinger
+- (TNT-699): Fikset at måleoverlegg ble slettet korrekt
+- (TNT-700): Fikset at punktoverlegg ble slettet korrekt
+- (TNT-703): Fikset tips og triks-import og ugyldige UI-elementer
+- Fjernet brukerundersøkelses-lenke
+- Fikset utskrift-API-URL for produksjon
+- Fikset inkludering av API-token i utskrift-URL
+
+## Uke 18
+- (TNT-498): Forbedret søk: fjernet kommaer fra adresseforespørsel og fikset rekkefølge på søkeresultater
+- ECC lagt tilbake i nautisk kart
+- Fix: oppdatert linjestil-håndtering for å bevare original linjedash ved valg
+
+## Uke 17
+- (TNT-676): Ny popover for bakgrunnskart-velger
+- Fikset eksport av tegninger
+- Fikset at solide linjer ble skrevet ut som stiplete i PDF
+- Støtte for multi-geometrier i GeoJSON og normalisering til 2D-koordinater
+
+## Uke 16
+- (TNT-679): Oppdatert tips og triks
+- Matrikkelen bruker nå singleImage for bedre ytelse
+- Lagt til brukerundersøkelses-lenke (midlertidig)
+
 ## Uke 15
 - (TNT-612): Lagt til mulighet for å velge stiplet linje i tegnefunksjonen
 - (TNT-619): U-tasten skjuler/viser menyen; tips om dette lagt til i tips og triks
